@@ -6,7 +6,7 @@
 [ext_resource path="res://Levels/TemplateLevel.tscn" type="PackedScene" id=4]
 [ext_resource path="res://Interface/AcessCard.tscn" type="PackedScene" id=5]
 [ext_resource path="res://Characters/NPC/Camera.tscn" type="PackedScene" id=6]
-[ext_resource path="res://Characters/NPC/GuardRonda.tscn" type="PackedScene" id=7]
+[ext_resource path="res://Characters/NPC/GuardRonda2.tscn" type="PackedScene" id=7]
 [ext_resource path="res://Levels/Navigation2D.gd" type="Script" id=8]
 [ext_resource path="res://Levels/Destinations.gd" type="Script" id=9]
 [ext_resource path="res://Loot/Briefcase.tscn" type="PackedScene" id=10]
@@ -47,7 +47,7 @@ position = Vector2( 244, 398 )
 rotation = 0.872665
 
 [node name="GuardaRonda" parent="Guards" index="0" instance=ExtResource( 7 )]
-position = Vector2( 495, 1203 )
+position = Vector2( 600, 1284 )
 
 [node name="SimpleDoor" parent="Doors" index="0" instance=ExtResource( 1 )]
 position = Vector2( 384, 229 )

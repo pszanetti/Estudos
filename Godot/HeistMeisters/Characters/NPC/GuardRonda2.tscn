@@ -1,0 +1,49 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://Characters/NPC/GuardRonda2.gd" type="Script" id=1]
+[ext_resource path="res://GFX/PNG/Man Red/manRed_stand.png" type="Texture" id=2]
+[ext_resource path="res://Characters/NPC/Guard.tscn" type="PackedScene" id=3]
+
+[sub_resource type="CapsuleShape2D" id=3]
+height = 22.0
+
+[sub_resource type="OccluderPolygon2D" id=4]
+polygon = PoolVector2Array( -12, -7, -10, -19, -5, -21, 1, -21, 6, -17, 7, -8, 9, -2, 7, 8, 6, 17, 2, 21, -6, 21, -11, 17, -12, 7, -14, 0 )
+
+[sub_resource type="StreamTexture" id=2]
+flags = 4
+load_path = "res://.import/light.png-313669371dd3d7ff140182984723fdb2.stex"
+
+[sub_resource type="RectangleShape2D" id=5]
+extents = Vector2( 74, 88 )
+
+[node name="GuardaRonda" instance=ExtResource( 3 )]
+collision_mask = 23
+script = ExtResource( 1 )
+look_speed_deg = 90.0
+look_min_deg = 180.0
+look_max_deg = 360.0
+align_speed_deg = 720.0
+
+[node name="Sprite" parent="." index="0"]
+texture = ExtResource( 2 )
+
+[node name="CollisionShape2D" parent="." index="1"]
+position = Vector2( -3, 0 )
+shape = SubResource( 3 )
+
+[node name="LightOccluder2D" parent="." index="2"]
+occluder = SubResource( 4 )
+
+[node name="Torch" parent="." index="3"]
+texture = SubResource( 2 )
+
+[node name="PlayerDetection" type="Area2D" parent="." index="5"]
+position = Vector2( -38, -9 )
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetection" index="0"]
+position = Vector2( 0, 9 )
+shape = SubResource( 5 )
+
+[connection signal="body_entered" from="PlayerDetection" to="." method="_on_PlayerDetection_body_entered"]
