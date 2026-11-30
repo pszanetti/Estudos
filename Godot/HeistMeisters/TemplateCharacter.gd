@@ -92,7 +92,7 @@ func collect_briefcase() -> void:
 	add_child(loot)
 	get_tree().call_group("Loot", "collect_loot")
 	get_tree().call_group("Exit", "show")
-	pass
+
 
 func create_card(car_name):
 	var card = Node.new()
