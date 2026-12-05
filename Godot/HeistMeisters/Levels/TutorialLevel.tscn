@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=2]
+[gd_scene load_steps=17 format=2]
 
 [ext_resource path="res://Interface/Doors/SimpleDoor.tscn" type="PackedScene" id=1]
 [ext_resource path="res://Interface/Doors/Door.tscn" type="PackedScene" id=2]
@@ -12,6 +12,8 @@
 [ext_resource path="res://Loot/Briefcase.tscn" type="PackedScene" id=10]
 [ext_resource path="res://GFX/Interface/PNG/crossair_whiteOutline.png" type="Texture" id=11]
 [ext_resource path="res://Levels/TutorialLevel.gd" type="Script" id=12]
+[ext_resource path="res://Interface/TutorialGui.tscn" type="PackedScene" id=13]
+[ext_resource path="res://Interface/TemplateMessage.tscn" type="PackedScene" id=14]
 
 [sub_resource type="NavigationPolygon" id=1]
 vertices = PoolVector2Array( 228, 978, 993, 975, 986, 1498, 227, 1498 )
@@ -140,12 +142,26 @@ monitorable = false
 position = Vector2( -1, 0 )
 shape = SubResource( 2 )
 
-[node name="ObjectivePointer" type="Sprite" parent="." index="14"]
+[node name="ObjectivesMessages" type="Node" parent="." index="14"]
+
+[node name="WelcomeMessage" parent="ObjectivesMessages" index="0" instance=ExtResource( 14 )]
+
+[node name="NightVisionMessage" parent="ObjectivesMessages" index="1" instance=ExtResource( 14 )]
+
+[node name="CameraMessage" parent="ObjectivesMessages" index="2" instance=ExtResource( 14 )]
+
+[node name="GuardMessage" parent="ObjectivesMessages" index="3" instance=ExtResource( 14 )]
+
+[node name="BrifcaseMessage" parent="ObjectivesMessages" index="4" instance=ExtResource( 14 )]
+
+[node name="ObjectivePointer" type="Sprite" parent="." index="15"]
 position = Vector2( -187, 296 )
 z_index = 2
 texture = ExtResource( 11 )
 
-[node name="Tween" type="Tween" parent="." index="15"]
+[node name="Tween" type="Tween" parent="." index="16"]
+
+[node name="TutorialGui" parent="." index="17" instance=ExtResource( 13 )]
 
 [connection signal="body_entered" from="ObjectiveAreas/NightVisionObjective" to="." method="_on_NightVisionObjective_body_entered"]
 [connection signal="body_entered" from="ObjectiveAreas/DoorObjective" to="." method="_on_DoorObjective_body_entered"]
