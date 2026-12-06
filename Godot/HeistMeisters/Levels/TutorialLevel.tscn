@@ -145,14 +145,22 @@ shape = SubResource( 2 )
 [node name="ObjectivesMessages" type="Node" parent="." index="14"]
 
 [node name="WelcomeMessage" parent="ObjectivesMessages" index="0" instance=ExtResource( 14 )]
+message = "Welcome, please procede to objective marker using arrow keys"
 
 [node name="NightVisionMessage" parent="ObjectivesMessages" index="1" instance=ExtResource( 14 )]
+message = "Press V  to alternate nightvision mode"
 
-[node name="CameraMessage" parent="ObjectivesMessages" index="2" instance=ExtResource( 14 )]
+[node name="DoorMessage" parent="ObjectivesMessages" index="2" instance=ExtResource( 14 )]
+message = "Find access card and press Left mouse button to use to open this door"
 
-[node name="GuardMessage" parent="ObjectivesMessages" index="3" instance=ExtResource( 14 )]
+[node name="CameraMessage" parent="ObjectivesMessages" index="3" instance=ExtResource( 14 )]
+message = "Avoid being seen by the security camera"
 
-[node name="BrifcaseMessage" parent="ObjectivesMessages" index="4" instance=ExtResource( 14 )]
+[node name="GuardMessage" parent="ObjectivesMessages" index="4" instance=ExtResource( 14 )]
+message = "Avoid letting the security guard see you"
+
+[node name="BriefcaseMessage" parent="ObjectivesMessages" index="5" instance=ExtResource( 14 )]
+message = "Get the briefcase and go to exit"
 
 [node name="ObjectivePointer" type="Sprite" parent="." index="15"]
 position = Vector2( -187, 296 )

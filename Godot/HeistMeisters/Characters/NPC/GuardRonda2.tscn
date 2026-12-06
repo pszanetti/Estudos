@@ -24,6 +24,11 @@ look_speed_deg = 90.0
 look_min_deg = 180.0
 look_max_deg = 360.0
 align_speed_deg = 720.0
+stare_time = 0.9
+chase_speed = 1.0
+chase_stop_distance = 24.0
+chase_lose_distance = 400.0
+chase_repath_interval = 0.25
 
 [node name="Sprite" parent="." index="0"]
 texture = ExtResource( 2 )

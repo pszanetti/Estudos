@@ -1,7 +1,7 @@
 extends TextureProgress
 
 
-export var suspicion_multiplier = 2
+export var suspicion_multiplier = 1
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

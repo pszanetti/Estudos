@@ -43,24 +43,24 @@ custom_constants/separation = 20
 
 [node name="Label" type="Label" parent="CenterContainer/Bakcground/VBoxContainer"]
 margin_right = 376.0
-margin_bottom = 27.0
+margin_bottom = 14.0
 custom_colors/font_color = Color( 0, 0, 0, 1 )
 text = "WELCOME TO "
 align = 1
 
 [node name="Label2" type="Label" parent="CenterContainer/Bakcground/VBoxContainer"]
-margin_top = 47.0
+margin_top = 34.0
 margin_right = 376.0
-margin_bottom = 83.0
+margin_bottom = 70.0
 custom_colors/font_color = Color( 0, 0, 0, 1 )
 custom_fonts/font = SubResource( 1 )
 text = "HEIST MEISTERS"
 align = 1
 
 [node name="Split0" type="HBoxContainer" parent="CenterContainer/Bakcground/VBoxContainer"]
-margin_top = 103.0
+margin_top = 90.0
 margin_right = 376.0
-margin_bottom = 123.0
+margin_bottom = 110.0
 rect_min_size = Vector2( 300, 20 )
 custom_constants/separation = 0
 
@@ -72,13 +72,13 @@ texture = ExtResource( 4 )
 expand = true
 
 [node name="CenterContainer" type="CenterContainer" parent="CenterContainer/Bakcground/VBoxContainer"]
-margin_top = 143.0
+margin_top = 130.0
 margin_right = 376.0
-margin_bottom = 247.0
+margin_bottom = 234.0
 
 [node name="GridContainer" type="GridContainer" parent="CenterContainer/Bakcground/VBoxContainer/CenterContainer"]
-margin_left = 56.0
-margin_right = 320.0
+margin_left = 113.0
+margin_right = 263.0
 margin_bottom = 104.0
 columns = 2
 
@@ -89,9 +89,9 @@ rect_min_size = Vector2( 32, 32 )
 
 [node name="Label" type="Label" parent="CenterContainer/Bakcground/VBoxContainer/CenterContainer/GridContainer"]
 margin_left = 36.0
-margin_top = 2.0
-margin_right = 264.0
-margin_bottom = 29.0
+margin_top = 9.0
+margin_right = 150.0
+margin_bottom = 23.0
 custom_colors/font_color = Color( 0, 0, 0, 1 )
 text = "START MISSION"
 
@@ -103,9 +103,9 @@ rect_min_size = Vector2( 32, 32 )
 
 [node name="Label3" type="Label" parent="CenterContainer/Bakcground/VBoxContainer/CenterContainer/GridContainer"]
 margin_left = 36.0
-margin_top = 38.0
-margin_right = 264.0
-margin_bottom = 65.0
+margin_top = 45.0
+margin_right = 150.0
+margin_bottom = 59.0
 custom_colors/font_color = Color( 0, 0, 0, 1 )
 text = "TUTORIAL"
 
@@ -117,9 +117,9 @@ rect_min_size = Vector2( 32, 32 )
 
 [node name="Label2" type="Label" parent="CenterContainer/Bakcground/VBoxContainer/CenterContainer/GridContainer"]
 margin_left = 36.0
-margin_top = 74.0
-margin_right = 264.0
-margin_bottom = 101.0
+margin_top = 81.0
+margin_right = 150.0
+margin_bottom = 95.0
 custom_colors/font_color = Color( 0, 0, 0, 1 )
 text = "QUIT GME"
 
