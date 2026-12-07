@@ -10,10 +10,15 @@ func _ready() -> void:
 func update_pointer_position(objective_number):
 	var pointer = $ObjectivePointer
 	var objective_place = $ObjectiveAreas.get_child(objective_number)
+	var message = $ObjectivesMessages.get_child(objective_number)
 	destination_pos = objective_place.position
 	$Tween.interpolate_property(pointer, "position", pointer.position, 
 		destination_pos, 1.0,  Tween.TRANS_SINE, Tween.EASE_IN_OUT)
 	$Tween.start()
+	$TutorialGui/AnimationPlayer.play("MessageChange")
+	$TutorialGui/Control/NinePatchRect/Label.text = message.message 
+	
+	
 	pass
 
 func _on_NightVisionObjective_body_entered(body: Node) -> void:

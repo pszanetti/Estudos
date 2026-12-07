@@ -91,7 +91,7 @@ rotation = -1.5708
 [node name="ObjectiveAreas" type="Node" parent="." index="13"]
 
 [node name="NightVisionObjective" type="Area2D" parent="ObjectiveAreas" index="0"]
-position = Vector2( 399, 289 )
+position = Vector2( 277, 291 )
 collision_layer = 0
 monitorable = false
 
@@ -154,7 +154,7 @@ message = "Press V  to alternate nightvision mode"
 message = "Find access card and press Left mouse button to use to open this door"
 
 [node name="CameraMessage" parent="ObjectivesMessages" index="3" instance=ExtResource( 14 )]
-message = "Avoid being seen by the security camera"
+message = "Press V to disable night vision. And avoid being seen by the security camera."
 
 [node name="GuardMessage" parent="ObjectivesMessages" index="4" instance=ExtResource( 14 )]
 message = "Avoid letting the security guard see you"
